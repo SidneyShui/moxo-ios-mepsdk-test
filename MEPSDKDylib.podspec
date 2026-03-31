@@ -1,6 +1,6 @@
 Pod::Spec.new do |s|
   s.name        = "MEPSDKDylib"
-  s.version     = "10.8.1-test1"
+  s.version     = "10.8.2"
   s.summary     = "Dynamic lib for MEPSDK"
 
   s.description = <<-DESC
@@ -16,7 +16,7 @@ MEP(Moxtra Engagement Platform) is a SDK or platform for partners to intergrate 
 
   # SHA256: cc14c78e53a130c6b39fa1fb7537096294185636df95c11d06de7c10bffac829
   s.source = {
-    :http => "https://cdn.moxtra.com/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.8.1-test1.zip"
+    :http => "https://cdn.moxtra.com/mepsdk/dynamic/Dynamic_MEPSDK_iOS_v10.8.2.zip"
   }
 
   s.vendored_frameworks = "MEPSDK.xcframework"
